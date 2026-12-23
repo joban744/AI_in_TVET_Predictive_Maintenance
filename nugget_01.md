@@ -114,4 +114,53 @@ Which maintenance strategy uses machine condition data to identify possible prob
 - [( )] Preventive maintenance based only on a fixed schedule
 - [(X)] Predictive maintenance
 
-[[?]] Think about the use of sensors a
+[[?]] Think about the use of sensors and machine condition data.
+
+### Question 2
+
+A factory replaces a motor bearing every six months, regardless of its condition. Which maintenance strategy is this?
+
+- [( )] Reactive maintenance
+- [(X)] Preventive maintenance
+- [( )] Predictive maintenance
+
+[[?]] Think about maintenance at planned time intervals.
+
+### Question 3
+
+Which statements about AI-assisted predictive maintenance are correct? Select all correct answers.
+
+- [[X]] Sensors collect information about machine conditions.
+- [[ ]] AI can guarantee that machines will never fail.
+- [[X]] AI can help identify unusual patterns in machine data.
+- [[ ]] AI completely replaces maintenance technicians.
+- [[X]] Qualified technicians must evaluate AI warnings.
+
+[[?]] Remember that AI supports human decisions but does not replace human responsibility.
+
+## 7. Summary
+
+- Reactive maintenance takes place after a machine fails, while preventive maintenance follows a planned schedule.
+- Predictive maintenance uses machine condition data to identify possible problems before failure.
+- AI supports maintenance decisions, but qualified humans remain responsible for safe actions.
+
+## 8. References
+
+- U.S. Department of Energy (2010). Operations and Maintenance Best Practices: A Guide to Achieving Operational Efficiency, Release 3.0.
+- LiaScript (n.d.). [LiaScript Documentation](https://liascript.github.io/).
+
+<!-- CHECK: Verify the technical reference before final submission. -->
+
+## 9. Licence and AI Declaration
+
+*Author:* Joban Singh
+
+*Licence:* [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
+
+*Image credits:* No external images are used in this learning nugget.
+
+*AI declaration:* ChatGPT (OpenAI) was used to support the development of the learning content, workplace examples, quiz questions and LiaScript code. The author is responsible for reviewing the technical accuracy, educational suitability and final content.
+
+*Data declaration:* The workplace scenario and sensor measurements are fictional and are used for educational purposes only.
+
+*End of Nugget 1*
